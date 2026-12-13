@@ -1,6 +1,6 @@
 import os
 
-TEXT = "That 6 p.m. Friday 'quick question' that became my weekend? Next time, send it to the nephew you promoted over me."
+TEXT = "3 a.m.: you ate the last slice of cheesecake 'to save it from expiring,' then left the empty box for your sister to blame at breakfast — I saw everything."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
