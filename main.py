@@ -1,8 +1,17 @@
-import os
+"""Fridge-light one-liner entry, spoken at 3 a.m."""
+from pathlib import Path
 
-TEXT = "3 a.m.: you ate the last slice of cheesecake 'to save it from expiring,' then left the empty box for your sister to blame at breakfast — I saw everything."
+LINE = (
+    "3 a.m.: you ate the last slice of cheesecake "
+    "'to save it from expiring,' then left the empty box "
+    "for your sister to blame at breakfast — I saw everything."
+)
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
-print(TEXT)
+def main() -> None:
+    target = Path("/output/entry.txt")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(LINE, encoding="utf-8")
+    print(LINE)
+
+if __name__ == "__main__":
+    main()
